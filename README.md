@@ -1,4 +1,4 @@
-# FaceTime HD Firmware Installer for OpenBSD
+# FaceTime HD Firmware and Sensor Calibration Installer for OpenBSD
 
 Скрипт для автоматического извлечения и установки проприетарной прошивки **FaceTime HD** (версия **1.43.0**) на **OpenBSD** (протестировано на версии 8.0).
 
