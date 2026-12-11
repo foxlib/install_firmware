@@ -250,6 +250,6 @@ else
     doas install -m 644 *_01XX.dat /etc/firmware/facetimehd/
 fi
 
-msg "ГОТОВО. Файлы калибровки успешно установлены в /etc/firmware/facetimehd/"
 echo ""
+msg "ГОТОВО. Файлы калибровки успешно установлены в /etc/firmware/facetimehd/"
 msg "ГОТОВО! Прошивка успешно установлена в $INSTALL_DIR/firmware.bin"
