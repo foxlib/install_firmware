@@ -28,10 +28,10 @@
 ```sh
 # Клонируйте репозиторий
 git clone https://github.com/foxlib/install_firmware.git
-cd facetimehd-firmware-openbsd
+cd install_firmware
 
 # Сделайте скрипт исполняемым
-chmod +x install_facetimehd.sh
+chmod +x install_firmware.sh
 
 # Запустите скрипт
-sh install_facetimehd.sh
+sh install_firmware.sh
