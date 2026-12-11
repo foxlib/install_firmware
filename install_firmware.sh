@@ -55,7 +55,7 @@ msg "Шаг 1: Создание рабочего каталога MyFirmware..."
 mkdir -p MyFirmware
 cd MyFirmware || err "Не удалось перейти в каталог MyFirmware"
 
-msg "Шаг 2: Установка необходимых утилит (curl, xz, gcpio)..."
+msg "Шаг 2: Установка необходимых утилит (curl, xz, gcpio, 7zip, unrar)..."
 # gcpio — это GNU cpio, он нужен для формата odc
 $SUDO pkg_add -I curl xz gcpio 7zip unrar >/dev/null 2>&1 || true
 msg2 "Утилиты установлены (или уже были установлены)."
