@@ -35,3 +35,13 @@ chmod +x install_firmware.sh
 
 # Запустите скрипт
 sh install_firmware.sh
+
+# Удаление временного каталога install_firmware
+После сообщения:
+==> ГОТОВО! Прошивка успешно установлена в /etc/firmware/facetimehd/firmware.bin
+удалите каталог командами
+cd ..
+rm -rf install_firmware
+
+
+
