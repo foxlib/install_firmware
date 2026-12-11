@@ -27,7 +27,7 @@
 
 ```sh
 # Клонируйте репозиторий
-git clone https://github.com/foxlib/facetimehd-firmware-openbsd.git
+git clone https://github.com/foxlib/install_firmware.git
 cd facetimehd-firmware-openbsd
 
 # Сделайте скрипт исполняемым
