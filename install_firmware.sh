@@ -57,7 +57,7 @@ cd MyFirmware || err "Не удалось перейти в каталог MyFir
 
 msg "Шаг 2: Установка необходимых утилит (curl, xz, gcpio)..."
 # gcpio — это GNU cpio, он нужен для формата odc
-$SUDO pkg_add -I curl xz gcpio >/dev/null 2>&1 || true
+$SUDO pkg_add -I curl xz gcpio 7zip>/dev/null 2>&1 || true
 msg2 "Утилиты установлены (или уже были установлены)."
 
 msg "Шаг 3: Скачивание нужного диапазона из DMG и распаковка драйвера..."
