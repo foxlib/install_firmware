@@ -51,9 +51,9 @@ INSTALL_DIR='/etc/firmware/facetimehd'
 
 # --- Начало работы ----------------------------------------------------
 echo ""
-msg "Шаг 1: Создание рабочего каталога AppleFirmware..."
-mkdir -p AppleFirmware
-cd AppleFirmware || err "Не удалось перейти в каталог AppleFirmware"
+msg "Шаг 1: Создание рабочего каталога MyFirmware..."
+mkdir -p MyFirmware
+cd MyFirmware || err "Не удалось перейти в каталог MyFirmware"
 
 msg "Шаг 2: Установка необходимых утилит (curl, xz, gcpio)..."
 # gcpio — это GNU cpio, он нужен для формата odc
