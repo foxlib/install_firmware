@@ -49,7 +49,7 @@ sh install_firmware.sh
 ```
 
 ## Удаление временного каталога install_firmware
-После сообщения:
+После завершения работы скрипта и сообщения:
 
 ==> ГОТОВО! Прошивка успешно установлена в /etc/firmware/facetimehd/firmware.bin
 
